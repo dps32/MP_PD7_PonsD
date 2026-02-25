@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob: https://ssl.gstatic.com 'unsafe-eval'; style-src 'self' 'unsafe-inline'; media-src * blob:; img-src 'self' data: blob: content:;">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="msapplication-tap-highlight" content="no">
+    <meta name="viewport" content="initial-scale=1, width=device-width, viewport-fit=cover, user-scalable=no">
+    <meta name="color-scheme" content="dark">
+    <link rel="stylesheet" href="css/index.css">
+    <title>Cámara Cordova</title>
+</head>
+<body>
+    <header class="header">
+        <h1>Cámara Cordova</h1>
+    </header>
+
+    <section class="camera-section">
+        <video id="cameraVideo" autoplay playsinline muted></video>
+        <div class="camera-overlay">
+            <button id="btnCapture" class="btn-capture" title="Capturar foto">
+                <div class="btn-capture-inner"></div>
+            </button>
+        </div>
+    </section>
+
+    <section class="gallery-section">
+        <h2>Galería</h2>
+        <div id="gallery" class="gallery"></div>
+        <p id="emptyMsg" class="empty-msg">Aún no hay fotos.</p>
+    </section>
+
+    <canvas id="captureCanvas" style="display:none;"></canvas>
+
+
+
+    <script src="cordova.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>
